@@ -1,0 +1,54 @@
+{
+  "name": "rtk-framework",
+  "version": "0.0.1",
+  "description": "a framework for RTK",
+  "type": "module",
+  "main": "dist/rtk-framework.umd.js",
+  "module": "dist/rtk-framework.es.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/rtk-framework.es.js",
+      "require": "./dist/rtk-framework.umd.js"
+    }
+  },
+  "keywords": [
+    "rtk",
+    "framework"
+  ],
+  "author": "Caize Chen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chencaize/rtk-framework"
+  },
+  "scripts": {
+    "build": "tsc -b && vite build"
+  },
+  "peerDependencies": {
+    "antd": "^5.26.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.6.3",
+    "@reduxjs/toolkit": "^2.8.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@types/react-router-dom": "^5.3.3",
+    "@types/node": "^24.0.1",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5",
+    "antd": "^5.26.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.6.3",
+    "@reduxjs/toolkit": "^2.8.2"
+  }
+}
